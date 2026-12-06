@@ -1,0 +1,41 @@
+{
+  "profiles": {
+    "substack": "https://substack.com/@aethelios",
+    "medium": "https://medium.com/@Aethelios"
+  },
+  "articles": [
+    {
+      "id": "medium-deep-rl",
+      "platform": "Medium",
+      "title": "Beyond Hype: The Brutal Truth About Deep Reinforcement Learning",
+      "excerpt": "An examination of Deep Reinforcement Learning—where agents learn policies from raw sensory inputs and scalar rewards, and why sample inefficiency and instability remain central hurdles.",
+      "date": "2025-06-05",
+      "displayDate": "Jun 5, 2025",
+      "url": "https://medium.com/@Aethelios/beyond-hype-the-brutal-truth-about-deep-reinforcement-learning-a9b408ffaf4a",
+      "coverImage": "https://cdn-images-1.medium.com/max/1024/1*TSze0FvaBAUHEQLoSfEyBQ.png",
+      "tags": ["Reinforcement Learning", "Machine Learning", "AI"]
+    },
+    {
+      "id": "medium-algorithmic-cage",
+      "platform": "Medium",
+      "title": "The Algorithmic Cage: Will AI Trigger a Human Behavioral Sink?",
+      "excerpt": "Reflecting on historical behavioral sink experiments as a lens for thinking about an AI-abundant future and the risks of engineered convenience without purpose.",
+      "date": "2025-06-04",
+      "displayDate": "Jun 4, 2025",
+      "url": "https://medium.com/@Aethelios/the-algorithmic-cage-will-ai-trigger-a-human-behavioral-sink-54f380639d02",
+      "coverImage": "https://cdn-images-1.medium.com/max/1024/1*JY6kua0FgCBCgLbJyr1PcA.jpeg",
+      "tags": ["AI & Society", "Philosophy", "Technology"]
+    },
+    {
+      "id": "substack-transformers",
+      "platform": "Substack",
+      "title": "Dissecting Transformer Architecture: Mechanisms, Applications, and Limits",
+      "excerpt": "An Architectural, Functional, and Epistemic Audit of Modern Sequence Models.",
+      "date": "2025-05-25",
+      "displayDate": "May 25, 2025",
+      "url": "https://aethelios.substack.com/p/dissecting-transformer-architecture",
+      "coverImage": "https://substackcdn.com/image/fetch/$s_!jZ1P!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb91c2313-9d08-4c99-8247-10ab57288163_1030x590.png",
+      "tags": ["Transformers", "Deep Learning", "Architecture"]
+    }
+  ]
+}
