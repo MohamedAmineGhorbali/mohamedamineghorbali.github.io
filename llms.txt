@@ -3,7 +3,10 @@
 > Software engineer focused on applied AI and machine learning. Builds end-to-end systems from retrieval and language models to real-time voice and computer vision applications.
 
 - Website: https://mohamedamineghorbali.github.io/
-- CV (PDF): https://mohamedamineghorbali.github.io/data/MohamedAmineGhorbali-cv.pdf
+- Resume (EN, PDF): https://mohamedamineghorbali.github.io/data/Mohamed_Amine_Ghorbali_Resume_EN.pdf
+- CV (FR, PDF): https://mohamedamineghorbali.github.io/data/Mohamed_Amine_Ghorbali_CV_FR.pdf
+- Substack: https://substack.com/@aethelios
+- Medium: https://medium.com/@Aethelios
 - Email: mghorbali3@gmail.com
 - GitHub: https://github.com/Mohamedamineghorbali
 - LinkedIn: https://www.linkedin.com/in/mohamedamineghorbali/

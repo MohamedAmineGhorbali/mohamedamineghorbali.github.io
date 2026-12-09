@@ -14,7 +14,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="stylesheet.css?v=4">
+    <link rel="stylesheet" href="stylesheet.css?v=5">
 
     <!-- Open Graph -->
     <meta property="og:type" content="profile">
@@ -39,7 +39,7 @@
       {
         "@context": "https://schema.org",
         "@type": "ProfilePage",
-        "dateModified": "2026-12-06T15:46:00+01:00",
+        "dateModified": "2026-12-09T13:55:00+01:00",
         "mainEntity": {
           "@type": "Person",
           "@id": "https://mohamedamineghorbali.github.io/#person",
@@ -87,7 +87,7 @@
   </head>
 
   <body>
-    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <a class="skip-link" href="#main-content" data-i18n="skip">Skip to main content</a>
 
     <!-- ===== NAVIGATION ===== -->
     <nav class="nav" id="nav" aria-label="Primary navigation">
@@ -102,16 +102,17 @@
         </a>
 
         <ul class="nav-links" id="nav-links">
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#writing">Writing</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#education">Education</a></li>
-          <li><a href="#credentials">Credentials</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+          <li><a href="#writing" data-i18n="nav.writing">Writing</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#education" data-i18n="nav.education">Education</a></li>
+          <li><a href="#credentials" data-i18n="nav.credentials">Credentials</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
         </ul>
 
         <div class="nav-actions">
-          <button class="icon-btn" id="theme-toggle" aria-label="Toggle color theme" title="Toggle color theme">
+          <button class="lang-btn" id="lang-toggle" type="button" aria-label="Passer en français" title="Switch language (EN / FR)">FR</button>
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme">
             <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
               <circle cx="12" cy="12" r="4.5"/>
               <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
@@ -120,7 +121,7 @@
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
             </svg>
           </button>
-          <button class="icon-btn nav-hamburger" id="nav-hamburger" aria-label="Toggle navigation menu" aria-controls="nav-links" aria-expanded="false">
+          <button class="icon-btn nav-hamburger" id="nav-hamburger" type="button" aria-label="Toggle navigation menu" aria-controls="nav-links" aria-expanded="false">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
               <path d="M4 7h16M4 12h16M4 17h16"/>
             </svg>
@@ -136,31 +137,31 @@
           <div class="hero-grid">
             <div class="reveal">
               <div class="hero-kicker">
-                <span class="eyebrow">Applied AI &amp; Systems Engineering</span>
+                <span class="eyebrow" data-i18n="hero.eyebrow">Applied AI &amp; Systems Engineering</span>
               </div>
 
               <h1 class="hero-title">Mohamed Amine Ghorbali</h1>
-              <p class="hero-role">Software Engineer, Applied AI</p>
+              <p class="hero-role" data-i18n="hero.role">Software Engineer, Applied AI</p>
 
-              <p class="hero-lead">
+              <p class="hero-lead" data-i18n="hero.lead">
                 I design and ship end-to-end intelligent systems—bridging retrieval-augmented language models, privacy-preserving local inference, real-time voice pipelines, and 3D computer vision.
               </p>
 
               <div class="hero-cta-row">
-                <a href="data/MohamedAmineGhorbali-cv.pdf" class="btn btn-primary" target="_blank" rel="noopener">
+                <a href="data/Mohamed_Amine_Ghorbali_Resume_EN.pdf" id="hero-cv-link" class="btn btn-primary" target="_blank" rel="noopener">
                   <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" aria-hidden="true">
                     <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
                     <polyline points="7 10 12 15 17 10"/>
                     <line x1="12" y1="15" x2="12" y2="3"/>
                   </svg>
-                  Curriculum Vitae
+                  <span data-i18n="hero.cv">Resume (EN)</span>
                 </a>
-                <a href="#experience" class="btn btn-secondary">Experience</a>
-                <a href="#writing" class="btn btn-secondary">Writing &amp; Ideas</a>
+                <a href="#experience" class="btn btn-secondary" data-i18n="nav.experience">Experience</a>
+                <a href="#writing" class="btn btn-secondary" data-i18n="hero.writing">Writing &amp; Ideas</a>
               </div>
 
               <div class="social-strip">
-                <span class="social-strip-label">Channels //</span>
+                <span class="social-strip-label" data-i18n="hero.channels">Channels //</span>
                 <a href="mailto:mghorbali3@gmail.com" class="social-link-text">Email</a>
                 <a href="https://github.com/Mohamedamineghorbali" class="social-link-text" target="_blank" rel="noopener">GitHub</a>
                 <a href="https://www.linkedin.com/in/mohamedamineghorbali/" class="social-link-text" target="_blank" rel="noopener">LinkedIn</a>
@@ -172,7 +173,7 @@
 
             <aside class="hero-specimen reveal" aria-label="Portrait">
               <div class="specimen-photo">
-                <img src="images/MohamedAmineGhorbali.png" alt="Mohamed Amine Ghorbali — Applied AI Software Engineer" width="800" height="800" fetchpriority="high">
+                <img src="images/MohamedAmineGhorbali.png" alt="Mohamed Amine Ghorbali — Applied AI Software Engineer" width="1280" height="1229" fetchpriority="high">
               </div>
               <div class="specimen-caption">
                 <span>FIG. 01 — M.A. GHORBALI</span>
@@ -188,8 +189,8 @@
         <div class="container">
           <div class="section-header reveal">
             <div>
-              <span class="eyebrow">§ 01 — Engineering History</span>
-              <h2 class="section-title">Experience <em>Ledger</em></h2>
+              <span class="eyebrow" data-i18n="exp.eyebrow">§ 01 — Engineering History</span>
+              <h2 class="section-title" data-i18n-html="exp.title">Experience <em>Ledger</em></h2>
             </div>
             <span class="section-meta">2023 – 2026</span>
           </div>
@@ -198,15 +199,15 @@
             <article class="ledger-row reveal">
               <div class="ledger-left">
                 <span class="ledger-org">Solvinya Group</span>
-                <span class="ledger-date">Jan 2026 – Jul 2026</span>
+                <span class="ledger-date" data-i18n="exp.1.date">Jan 2026 – Jul 2026</span>
               </div>
               <div class="ledger-right">
-                <h3>AI Research &amp; Engineering Intern</h3>
-                <p class="ledger-summary">Designed and developed three AI microservices for Hirevyn, an HR platform, using locally hosted language models to support data privacy.</p>
+                <h3 data-i18n="exp.1.role">AI Research &amp; Engineering Intern</h3>
+                <p class="ledger-summary" data-i18n="exp.1.summary">Designed and developed three AI microservices for Hirevyn, an HR platform, using locally hosted language models to support data privacy.</p>
                 <ul class="ledger-list">
-                  <li>Built a hybrid RAG-based HR policy assistant combining BM25 sparse retrieval, dense embeddings, RRF fusion, and cross-encoder re-ranking, achieving 86.7% Recall@5 with citation-backed source passages.</li>
-                  <li>Designed an asynchronous resume analysis engine (FastAPI + Celery) that parses PDF/DOCX resumes into structured Pydantic schemas and generates candidate scoring, interview prep questions, and study flashcards via local LLM inference — reaching 87.4% field-level parsing accuracy and 95.8% JSON schema adherence.</li>
-                  <li>Developed a real-time voice interview agent over WebSocket/WebRTC, integrating faster-whisper ASR, Silero VAD, and Piper TTS with an LLM-driven question-generation state machine.</li>
+                  <li data-i18n="exp.1.b1">Built a hybrid RAG-based HR policy assistant combining BM25 sparse retrieval, dense embeddings, RRF fusion, and cross-encoder re-ranking, achieving 86.7% Recall@5 with citation-backed source passages.</li>
+                  <li data-i18n="exp.1.b2">Designed an asynchronous resume analysis engine (FastAPI + Celery) that parses PDF/DOCX resumes into structured Pydantic schemas and generates candidate scoring, interview prep questions, and study flashcards via local LLM inference — reaching 87.4% field-level parsing accuracy and 95.8% JSON schema adherence.</li>
+                  <li data-i18n="exp.1.b3">Developed a real-time voice interview agent over WebSocket/WebRTC, integrating faster-whisper ASR, Silero VAD, and Piper TTS with an LLM-driven question-generation state machine.</li>
                 </ul>
               </div>
             </article>
@@ -214,16 +215,16 @@
             <article class="ledger-row reveal">
               <div class="ledger-left">
                 <span class="ledger-org">Confledis SAS</span>
-                <span class="ledger-date">Jul 2025 – Sep 12, 2025 · Remote, France</span>
+                <span class="ledger-date" data-i18n="exp.2.date">Jul 2025 – Sep 12, 2025 · Remote, France</span>
               </div>
               <div class="ledger-right">
-                <h3>Software Engineer Intern</h3>
-                <p class="ledger-summary">Contributed to a teleconsultation and patient follow-up platform, working across backend services, cloud deployment, and responsive web and mobile interfaces.</p>
+                <h3 data-i18n="exp.2.role">Software Engineer Intern</h3>
+                <p class="ledger-summary" data-i18n="exp.2.summary">Contributed to a teleconsultation and patient follow-up platform, working across backend services, cloud deployment, and responsive web and mobile interfaces.</p>
                 <ul class="ledger-list">
-                  <li>Implemented backend services with AWS Amplify, Lambda, RDS, and Django REST APIs.</li>
-                  <li>Built responsive interfaces with React and Ionic for patient and clinician workflows.</li>
-                  <li>Set up CI/CD pipelines and automated tests for staging and production deployments.</li>
-                  <li>Refactored legacy code to improve maintainability and performance.</li>
+                  <li data-i18n="exp.2.b1">Implemented backend services with AWS Amplify, Lambda, RDS, and Django REST APIs.</li>
+                  <li data-i18n="exp.2.b2">Built responsive interfaces with React and Ionic for patient and clinician workflows.</li>
+                  <li data-i18n="exp.2.b3">Set up CI/CD pipelines and automated tests for staging and production deployments.</li>
+                  <li data-i18n="exp.2.b4">Refactored legacy code to improve maintainability and performance.</li>
                 </ul>
               </div>
             </article>
@@ -231,15 +232,15 @@
             <article class="ledger-row reveal">
               <div class="ledger-left">
                 <span class="ledger-org">ESPRIT University</span>
-                <span class="ledger-date">Jun 2024 – Jul 2024 · Tunisia</span>
+                <span class="ledger-date" data-i18n="exp.3.date">Jun 2024 – Jul 2024 · Tunisia</span>
               </div>
               <div class="ledger-right">
-                <h3>AI Research &amp; Development Intern</h3>
-                <p class="ledger-summary">Built a real-time sign language to text translation system using deep learning, combining visual feature extraction and sequence modeling for end-to-end gesture recognition.</p>
+                <h3 data-i18n="exp.3.role">AI Research &amp; Development Intern</h3>
+                <p class="ledger-summary" data-i18n="exp.3.summary">Built a real-time sign language to text translation system using deep learning, combining visual feature extraction and sequence modeling for end-to-end gesture recognition.</p>
                 <ul class="ledger-list">
-                  <li>Engineered CNN architectures for spatial encoding of sign language video frames, achieving over 90% accuracy.</li>
-                  <li>Developed and optimized LSTM models for temporal sequence interpretation of gestures.</li>
-                  <li>Trained a gloss-to-text decoder using Transformer-based seq2seq models for natural language generation.</li>
+                  <li data-i18n="exp.3.b1">Engineered CNN architectures for spatial encoding of sign language video frames, achieving over 90% accuracy.</li>
+                  <li data-i18n="exp.3.b2">Developed and optimized LSTM models for temporal sequence interpretation of gestures.</li>
+                  <li data-i18n="exp.3.b3">Trained a gloss-to-text decoder using Transformer-based seq2seq models for natural language generation.</li>
                 </ul>
               </div>
             </article>
@@ -247,15 +248,15 @@
             <article class="ledger-row reveal">
               <div class="ledger-left">
                 <span class="ledger-org">CognitionHex</span>
-                <span class="ledger-date">Jun 2023 – Sep 2023 · Tunis</span>
+                <span class="ledger-date" data-i18n="exp.4.date">Jun 2023 – Sep 2023 · Tunis</span>
               </div>
               <div class="ledger-right">
-                <h3>Software Engineer Intern</h3>
-                <p class="ledger-summary">Engineered core backend infrastructure for an e-commerce platform tailored to game developers and digital artists, focusing on secure transactions, data integrity, and scalable API design.</p>
+                <h3 data-i18n="exp.4.role">Software Engineer Intern</h3>
+                <p class="ledger-summary" data-i18n="exp.4.summary">Engineered core backend infrastructure for an e-commerce platform tailored to game developers and digital artists, focusing on secure transactions, data integrity, and scalable API design.</p>
                 <ul class="ledger-list">
-                  <li>Architected a Laravel backend with RESTful APIs for digital asset distribution and user management.</li>
-                  <li>Designed a relational MySQL database schema for product catalogs, user profiles, and transactional records.</li>
-                  <li>Integrated payment processing gateways with webhook handling for real-time verification and automated order fulfillment.</li>
+                  <li data-i18n="exp.4.b1">Architected a Laravel backend with RESTful APIs for digital asset distribution and user management.</li>
+                  <li data-i18n="exp.4.b2">Designed a relational MySQL database schema for product catalogs, user profiles, and transactional records.</li>
+                  <li data-i18n="exp.4.b3">Integrated payment processing gateways with webhook handling for real-time verification and automated order fulfillment.</li>
                 </ul>
               </div>
             </article>
@@ -268,15 +269,15 @@
         <div class="container">
           <div class="section-header reveal">
             <div>
-              <span class="eyebrow">§ 02 — Essays &amp; Technical Audits</span>
-              <h2 class="section-title">Writing &amp; <em>Ideas</em></h2>
+              <span class="eyebrow" data-i18n="writing.eyebrow">§ 02 — Essays &amp; Technical Audits</span>
+              <h2 class="section-title" data-i18n-html="writing.title">Writing &amp; <em>Ideas</em></h2>
             </div>
             <span class="section-meta" id="writing-count">3 Published Essays</span>
           </div>
 
           <div class="writing-controls reveal">
             <div class="filter-tabs" role="group" aria-label="Filter articles by platform">
-              <button class="filter-tab" type="button" data-filter="all" aria-pressed="true">All</button>
+              <button class="filter-tab" type="button" data-filter="all" aria-pressed="true" data-i18n="writing.all">All</button>
               <button class="filter-tab" type="button" data-filter="Substack" aria-pressed="false">Substack</button>
               <button class="filter-tab" type="button" data-filter="Medium" aria-pressed="false">Medium</button>
             </div>
@@ -351,41 +352,41 @@
         <div class="container">
           <div class="section-header reveal">
             <div>
-              <span class="eyebrow">§ 03 — Selected Engineering</span>
-              <h2 class="section-title">Project <em>Case Studies</em></h2>
+              <span class="eyebrow" data-i18n="proj.eyebrow">§ 03 — Selected Engineering</span>
+              <h2 class="section-title" data-i18n-html="proj.title">Project <em>Case Studies</em></h2>
             </div>
-            <span class="section-meta">Architecture &amp; Outcomes</span>
+            <span class="section-meta" data-i18n="proj.meta">Architecture &amp; Outcomes</span>
           </div>
 
           <div class="case-studies">
             <article class="case-study reveal">
               <div class="case-aside">
                 <div>
-                  <div class="case-num">Case Study 01 // Medical AI</div>
-                  <div class="case-date">Jan 2025 – May 2025</div>
+                  <div class="case-num" data-i18n="proj.1.num">Case Study 01 // Medical AI</div>
+                  <div class="case-date" data-i18n="proj.1.date">Jan 2025 – May 2025</div>
                 </div>
                 <div class="case-metric-box">
                   <strong>3D U-Net + CBAM</strong>
-                  <span>End-to-end CT Pipeline</span>
+                  <span data-i18n="proj.1.metric">End-to-end CT Pipeline</span>
                 </div>
               </div>
 
               <div class="case-body">
-                <h3>PneumaTect — AI-Powered Pulmonary Nodule Detection and Classification</h3>
-                <p class="case-summary">
+                <h3 data-i18n="proj.1.title">PneumaTect — AI-Powered Pulmonary Nodule Detection and Classification</h3>
+                <p class="case-summary" data-i18n="proj.1.summary">
                   Designed and deployed a 3D medical image analysis platform integrating a Laravel web interface with a FastAPI-based deep learning inference engine to assist with pulmonary nodule segmentation, classification, and risk assessment.
                 </p>
                 <div class="case-specs">
                   <div class="case-spec">
-                    <div class="case-spec-label">Architecture</div>
-                    <p>Decoupled Laravel frontend/orchestration layer communicating with an asynchronous FastAPI inference service running volumetric 3D deep learning models.</p>
+                    <div class="case-spec-label" data-i18n="proj.archLabel">Architecture</div>
+                    <p data-i18n="proj.1.arch">Decoupled Laravel frontend/orchestration layer communicating with an asynchronous FastAPI inference service running volumetric 3D deep learning models.</p>
                   </div>
                   <div class="case-spec">
-                    <div class="case-spec-label">Technical Pipeline</div>
+                    <div class="case-spec-label" data-i18n="proj.1.pipeLabel">Technical Pipeline</div>
                     <ul>
-                      <li>Segmented pulmonary nodules in CT scans using a 3D U-Net with CBAM attention.</li>
-                      <li>Classified nodules via 3D CNNs into benign/malignant categories and subtypes.</li>
-                      <li>Predicted cancer stage, mortality risk, and lung function decline.</li>
+                      <li data-i18n="proj.1.b1">Segmented pulmonary nodules in CT scans using a 3D U-Net with CBAM attention.</li>
+                      <li data-i18n="proj.1.b2">Classified nodules via 3D CNNs into benign/malignant categories and subtypes.</li>
+                      <li data-i18n="proj.1.b3">Predicted cancer stage, mortality risk, and lung function decline.</li>
                     </ul>
                   </div>
                 </div>
@@ -402,31 +403,31 @@
             <article class="case-study reveal">
               <div class="case-aside">
                 <div>
-                  <div class="case-num">Case Study 02 // Domain LLMs</div>
-                  <div class="case-date">Apr 2024</div>
+                  <div class="case-num" data-i18n="proj.2.num">Case Study 02 // Domain LLMs</div>
+                  <div class="case-date" data-i18n="proj.2.date">Apr 2024</div>
                 </div>
                 <div class="case-metric-box">
-                  <strong>91% Accuracy</strong>
-                  <span>Financial Metric Extraction</span>
+                  <strong data-i18n="proj.2.metricVal">91% Accuracy</strong>
+                  <span data-i18n="proj.2.metric">Financial Metric Extraction</span>
                 </div>
               </div>
 
               <div class="case-body">
-                <h3>Fine-tuning LLM for Financial Report Analysis &amp; Summarization</h3>
-                <p class="case-summary">
+                <h3 data-i18n="proj.2.title">Fine-tuning LLM for Financial Report Analysis &amp; Summarization</h3>
+                <p class="case-summary" data-i18n="proj.2.summary">
                   Fine-tuned a domain-specific LLaMA 2 model to parse SEC financial filings (10-K, 10-Q), extract structured financial metrics, flag risk indicators, and synthesize executive-ready MD&amp;A summaries.
                 </p>
                 <div class="case-specs">
                   <div class="case-spec">
-                    <div class="case-spec-label">Data &amp; Approach</div>
-                    <p>Curated an annotated corpus of SEC filings via the SEC EDGAR API and regex-based entity extraction, adapting LLaMA 2 for structured financial reasoning.</p>
+                    <div class="case-spec-label" data-i18n="proj.2.dataLabel">Data &amp; Approach</div>
+                    <p data-i18n="proj.2.data">Curated an annotated corpus of SEC filings via the SEC EDGAR API and regex-based entity extraction, adapting LLaMA 2 for structured financial reasoning.</p>
                   </div>
                   <div class="case-spec">
-                    <div class="case-spec-label">Documented Results</div>
+                    <div class="case-spec-label" data-i18n="proj.2.resLabel">Documented Results</div>
                     <ul>
-                      <li>91% extraction accuracy across revenue, net income, EPS, and related metrics.</li>
-                      <li>MD&amp;A summaries rated 85%+ in clarity and factual correctness by domain experts.</li>
-                      <li>Automated trend detection and risk flagging via in-context financial modeling.</li>
+                      <li data-i18n="proj.2.b1">91% extraction accuracy across revenue, net income, EPS, and related metrics.</li>
+                      <li data-i18n="proj.2.b2">MD&amp;A summaries rated 85%+ in clarity and factual correctness by domain experts.</li>
+                      <li data-i18n="proj.2.b3">Automated trend detection and risk flagging via in-context financial modeling.</li>
                     </ul>
                   </div>
                 </div>
@@ -447,23 +448,23 @@
         <div class="container">
           <div class="section-header reveal">
             <div>
-              <span class="eyebrow">§ 04 — Academic Background</span>
-              <h2 class="section-title">Education</h2>
+              <span class="eyebrow" data-i18n="edu.eyebrow">§ 04 — Academic Background</span>
+              <h2 class="section-title" data-i18n="edu.title">Education</h2>
             </div>
             <span class="section-meta">2020 – 2026</span>
           </div>
 
           <div class="edu-grid reveal">
             <article class="edu-card">
-              <span class="ledger-date">Sep 2023 – Jul 2026 · Tunisia</span>
-              <h3>ESPRIT – Private Higher School of Engineering and Technology</h3>
-              <p>Software Engineering Degree — Specialization in Data Science</p>
+              <span class="ledger-date" data-i18n="edu.1.date">Sep 2023 – Jul 2026 · Tunisia</span>
+              <h3 data-i18n="edu.1.school">ESPRIT – Private Higher School of Engineering and Technology</h3>
+              <p data-i18n="edu.1.degree">Software Engineering Degree — Specialization in Data Science</p>
             </article>
 
             <article class="edu-card">
-              <span class="ledger-date">Sep 2020 – Jun 2023 · Tunisia</span>
-              <h3>Higher Institute of Computer Science (ISI)</h3>
-              <p>Bachelor of Computer Science</p>
+              <span class="ledger-date" data-i18n="edu.2.date">Sep 2020 – Jun 2023 · Tunisia</span>
+              <h3 data-i18n="edu.2.school">Higher Institute of Computer Science (ISI)</h3>
+              <p data-i18n="edu.2.degree">Bachelor of Computer Science</p>
             </article>
           </div>
         </div>
@@ -474,15 +475,15 @@
         <div class="container">
           <div class="section-header reveal" id="skills">
             <div>
-              <span class="eyebrow">§ 05 — Capabilities &amp; Background</span>
-              <h2 class="section-title">Stack &amp; <em>Credentials</em></h2>
+              <span class="eyebrow" data-i18n="cred.eyebrow">§ 05 — Capabilities &amp; Background</span>
+              <h2 class="section-title" data-i18n-html="cred.title">Stack &amp; <em>Credentials</em></h2>
             </div>
-            <span class="section-meta">Systems · Certifications · Volunteering</span>
+            <span class="section-meta" data-i18n="cred.meta">Systems · Certifications · Volunteering</span>
           </div>
 
           <div class="stack-matrix reveal">
             <div class="stack-col">
-              <div class="stack-col-title">AI, ML &amp; Retrieval</div>
+              <div class="stack-col-title" data-i18n="stack.1">AI, ML &amp; Retrieval</div>
               <div class="mono-tags">
                 <span class="mono-tag">PyTorch</span>
                 <span class="mono-tag">TensorFlow</span>
@@ -496,7 +497,7 @@
             </div>
 
             <div class="stack-col">
-              <div class="stack-col-title">Backend, Web &amp; Realtime</div>
+              <div class="stack-col-title" data-i18n="stack.2">Backend, Web &amp; Realtime</div>
               <div class="mono-tags">
                 <span class="mono-tag">Python</span>
                 <span class="mono-tag">FastAPI</span>
@@ -511,7 +512,7 @@
             </div>
 
             <div class="stack-col">
-              <div class="stack-col-title">Infrastructure &amp; MLOps</div>
+              <div class="stack-col-title" data-i18n="stack.3">Infrastructure &amp; MLOps</div>
               <div class="mono-tags">
                 <span class="mono-tag">AWS</span>
                 <span class="mono-tag">Docker</span>
@@ -527,26 +528,26 @@
 
           <div class="credentials-split">
             <div class="reveal" id="volunteering">
-              <h3 class="sub-heading">Volunteering</h3>
+              <h3 class="sub-heading" data-i18n="vol.title">Volunteering</h3>
               <div class="edu-item">
                 <h4>IEEE Computer Society ISI</h4>
-                <span class="ledger-date">Oct 2020 – Present</span>
-                <p>Member</p>
+                <span class="ledger-date" data-i18n="vol.1.date">Oct 2020 – Present</span>
+                <p data-i18n="vol.1.role">Member</p>
               </div>
               <div class="edu-item">
                 <h4>IEEE ISI Student Branch</h4>
-                <span class="ledger-date">Oct 2019 – Jul 2021</span>
-                <p>Social Media Manager</p>
+                <span class="ledger-date" data-i18n="vol.2.date">Oct 2019 – Jul 2021</span>
+                <p data-i18n="vol.2.role">Social Media Manager</p>
               </div>
               <div class="edu-item">
                 <h4>Freeways Association</h4>
-                <span class="ledger-date">Oct 2019 – Jan 2021</span>
-                <p>Team Leader HLP</p>
+                <span class="ledger-date" data-i18n="vol.3.date">Oct 2019 – Jan 2021</span>
+                <p data-i18n="vol.3.role">Team Leader HLP</p>
               </div>
             </div>
 
             <div class="reveal" id="certifications">
-              <h3 class="sub-heading">Certifications</h3>
+              <h3 class="sub-heading" data-i18n="cert.title">Certifications</h3>
               <div class="cert-row">
                 <div class="cert-year">2025</div>
                 <ul class="cert-items">
@@ -577,7 +578,7 @@
                 </ul>
               </div>
               <div class="cert-row">
-                <div class="cert-year">Other</div>
+                <div class="cert-year" data-i18n="cert.other">Other</div>
                 <ul class="cert-items">
                   <li><strong>Coursera</strong> — Python for Everybody Specialization</li>
                 </ul>
@@ -593,9 +594,9 @@
       <div class="container">
         <div class="footer-grid">
           <div>
-            <span class="eyebrow">§ 06 — Colophon &amp; Contact</span>
+            <span class="eyebrow" data-i18n="footer.eyebrow">§ 06 — Colophon &amp; Contact</span>
             <h2 class="footer-title">Mohamed Amine Ghorbali</h2>
-            <p class="footer-note">
+            <p class="footer-note" data-i18n="footer.note">
               Open to applied AI engineering, research collaborations, and systems architecture conversations.
             </p>
           </div>
@@ -606,8 +607,8 @@
             <a href="https://x.com/TheMohamedAmine" target="_blank" rel="noopener">X / Twitter ↗</a>
             <a href="https://substack.com/@aethelios" target="_blank" rel="noopener">Substack ↗</a>
             <a href="https://medium.com/@Aethelios" target="_blank" rel="noopener">Medium ↗</a>
-            <a href="data/MohamedAmineGhorbali-cv.pdf" target="_blank" rel="noopener">Download CV (PDF) ↗</a>
-            <a href="llms.txt">llms.txt ↗</a>
+            <a href="data/Mohamed_Amine_Ghorbali_Resume_EN.pdf" target="_blank" rel="noopener" data-i18n="footer.cvEn">Resume (EN · PDF) ↗</a>
+            <a href="data/Mohamed_Amine_Ghorbali_CV_FR.pdf" target="_blank" rel="noopener" data-i18n="footer.cvFr">CV (FR · PDF) ↗</a>
           </div>
         </div>
         <div class="footer-bottom">
@@ -653,11 +654,124 @@
         });
       });
 
+      // --- Language Toggle (EN / FR) ---
+      const FR_TRANSLATIONS = {
+        skip: 'Aller au contenu principal',
+        'nav.experience': 'Expérience',
+        'nav.writing': 'Écrits',
+        'nav.projects': 'Projets',
+        'nav.education': 'Formation',
+        'nav.credentials': 'Compétences',
+        'nav.contact': 'Contact',
+        'hero.eyebrow': 'IA Appliquée & Ingénierie Systèmes',
+        'hero.role': 'Ingénieur Logiciel, IA Appliquée',
+        'hero.lead': 'Je conçois et déploie des systèmes intelligents de bout en bout — combinant modèles de langage avec recherche augmentée (RAG), inférence locale respectueuse de la confidentialité, pipelines vocaux temps réel et vision par ordinateur 3D.',
+        'hero.cv': 'CV (FR)',
+        'hero.writing': 'Écrits & Idées',
+        'hero.channels': 'Liens //',
+        'exp.eyebrow': '§ 01 — Parcours Professionnel',
+        'exp.title': 'Parcours <em>&amp; Expériences</em>',
+        'exp.1.date': 'Jan 2026 – Juil 2026',
+        'exp.1.role': 'Stagiaire Recherche & Ingénierie IA',
+        'exp.1.summary': 'Conception et développement de trois microservices IA pour Hirevyn, une plateforme RH, utilisant des modèles de langage hébergés localement pour garantir la confidentialité des données.',
+        'exp.1.b1': 'Développement d’un assistant de politiques RH basé sur un RAG hybride combinant recherche BM25, embeddings denses, fusion RRF et re-ranking cross-encoder, atteignant 86,7 % de Recall@5 avec passages sourcés.',
+        'exp.1.b2': 'Conception d’un moteur asynchrone d’analyse de CV (FastAPI + Celery) transformant les PDF/DOCX en schémas Pydantic structurés avec notation, questions d’entretien et fiches de révision via LLM local — 87,4 % de précision par champ et 95,8 % de conformité JSON.',
+        'exp.1.b3': 'Développement d’un agent vocal d’entretien en temps réel sur WebSocket/WebRTC intégrant faster-whisper ASR, Silero VAD et Piper TTS avec une machine à états pilotée par LLM.',
+        'exp.2.date': 'Juil 2025 – 12 Sep 2025 · Télétravail, France',
+        'exp.2.role': 'Stagiaire Ingénieur Logiciel',
+        'exp.2.summary': 'Contribution à une plateforme de téléconsultation et de suivi patient : services backend, déploiement cloud et interfaces web et mobiles réactives.',
+        'exp.2.b1': 'Implémentation de services backend avec AWS Amplify, Lambda, RDS et Django REST API.',
+        'exp.2.b2': 'Développement d’interfaces réactives avec React et Ionic pour les parcours patients et cliniciens.',
+        'exp.2.b3': 'Mise en place de pipelines CI/CD et de tests automatisés pour les environnements de staging et de production.',
+        'exp.2.b4': 'Refactorisation de code existant pour améliorer la maintenabilité et les performances.',
+        'exp.3.date': 'Juin 2024 – Juil 2024 · Tunisie',
+        'exp.3.role': 'Stagiaire Recherche & Développement IA',
+        'exp.3.summary': 'Création d’un système de traduction en temps réel de la langue des signes vers le texte par apprentissage profond, combinant extraction visuelle et modélisation séquentielle.',
+        'exp.3.b1': 'Conception d’architectures CNN pour l’encodage spatial des images vidéo, dépassant 90 % de précision.',
+        'exp.3.b2': 'Développement et optimisation de modèles LSTM pour l’interprétation temporelle des gestes.',
+        'exp.3.b3': 'Entraînement d’un décodeur gloss-to-text par modèles seq2seq basés sur Transformer.',
+        'exp.4.date': 'Juin 2023 – Sep 2023 · Tunis',
+        'exp.4.role': 'Stagiaire Ingénieur Logiciel',
+        'exp.4.summary': 'Développement de l’infrastructure backend d’une plateforme e-commerce dédiée aux développeurs de jeux et artistes numériques, axée sur la sécurité des transactions et la scalabilité des API.',
+        'exp.4.b1': 'Architecture d’un backend Laravel avec API RESTful pour la distribution d’actifs numériques et la gestion des utilisateurs.',
+        'exp.4.b2': 'Conception d’un schéma relationnel MySQL optimisé pour les catalogues, profils et transactions.',
+        'exp.4.b3': 'Intégration de passerelles de paiement avec gestion de webhooks pour la vérification en temps réel et l’exécution automatique des commandes.',
+        'writing.eyebrow': '§ 02 — Essais & Analyses Techniques',
+        'writing.title': 'Écrits &amp; <em>Idées</em>',
+        'writing.all': 'Tout',
+        'proj.eyebrow': '§ 03 — Ingénierie Appliquée',
+        'proj.title': 'Études de <em>Cas</em>',
+        'proj.meta': 'Architecture & Résultats',
+        'proj.1.num': 'Étude de Cas 01 // IA Médicale',
+        'proj.1.date': 'Jan 2025 – Mai 2025',
+        'proj.1.metric': 'Pipeline CT de bout en bout',
+        'proj.1.title': 'PneumaTect — Détection et classification de nodules pulmonaires par IA',
+        'proj.1.summary': 'Conception et déploiement d’une plateforme d’analyse d’imagerie médicale 3D intégrant une interface Laravel et un moteur d’inférence FastAPI pour la segmentation, la classification et l’évaluation des risques.',
+        'proj.archLabel': 'Architecture',
+        'proj.1.arch': 'Couche d’orchestration Laravel découplée communiquant avec un service d’inférence asynchrone FastAPI exécutant des modèles 3D volumétriques.',
+        'proj.1.pipeLabel': 'Pipeline Technique',
+        'proj.1.b1': 'Segmentation des nodules pulmonaires sur scanners CT via un 3D U-Net avec attention CBAM.',
+        'proj.1.b2': 'Classification des nodules par CNN 3D en catégories bénignes/malignes et sous-types.',
+        'proj.1.b3': 'Prédiction du stade, du risque de mortalité et du déclin de la fonction pulmonaire.',
+        'proj.2.num': 'Étude de Cas 02 // LLM Spécialisés',
+        'proj.2.date': 'Avr 2024',
+        'proj.2.metricVal': '91 % de précision',
+        'proj.2.metric': 'Extraction de métriques financières',
+        'proj.2.title': 'Fine-tuning de LLM pour l’analyse et le résumé de rapports financiers',
+        'proj.2.summary': 'Fine-tuning d’un modèle LLaMA 2 spécialisé pour analyser les dépôts financiers SEC (10-K, 10-Q), extraire des indicateurs structurés, détecter les risques et générer des synthèses MD&A.',
+        'proj.2.dataLabel': 'Données & Approche',
+        'proj.2.data': 'Constitution d’un corpus annoté via l’API SEC EDGAR et extraction d’entités par expressions régulières, adaptant LLaMA 2 au raisonnement financier structuré.',
+        'proj.2.resLabel': 'Résultats Documentés',
+        'proj.2.b1': '91 % de précision d’extraction sur le chiffre d’affaires, le résultat net, le BPA et indicateurs associés.',
+        'proj.2.b2': 'Résumés MD&A évalués à plus de 85 % en clarté et exactitude factuelle par des experts du domaine.',
+        'proj.2.b3': 'Détection automatique de tendances et signalement des risques via modélisation financière en contexte.',
+        'edu.eyebrow': '§ 04 — Parcours Académique',
+        'edu.title': 'Formation',
+        'edu.1.date': 'Sep 2023 – Juil 2026 · Tunisie',
+        'edu.1.school': 'ESPRIT – École Supérieure Privée d’Ingénierie et de Technologies',
+        'edu.1.degree': 'Diplôme d’Ingénieur en Génie Logiciel — Spécialisation Data Science',
+        'edu.2.date': 'Sep 2020 – Juin 2023 · Tunisie',
+        'edu.2.school': 'Institut Supérieur d’Informatique (ISI)',
+        'edu.2.degree': 'Licence en Sciences Informatiques',
+        'cred.eyebrow': '§ 05 — Compétences & Distinctions',
+        'cred.title': 'Stack &amp; <em>Certifications</em>',
+        'cred.meta': 'Systèmes · Certifications · Bénévolat',
+        'stack.1': 'IA, ML & Recherche',
+        'stack.2': 'Backend, Web & Temps Réel',
+        'stack.3': 'Infrastructure & MLOps',
+        'vol.title': 'Engagement Associatif',
+        'vol.1.date': 'Oct 2020 – Présent',
+        'vol.1.role': 'Membre',
+        'vol.2.date': 'Oct 2019 – Juil 2021',
+        'vol.2.role': 'Responsable Réseaux Sociaux',
+        'vol.3.date': 'Oct 2019 – Jan 2021',
+        'vol.3.role': 'Chef d’équipe HLP',
+        'cert.title': 'Certifications',
+        'cert.other': 'Autre',
+        'footer.eyebrow': '§ 06 — Colophon & Contact',
+        'footer.note': 'Ouvert aux opportunités en ingénierie IA appliquée, collaborations de recherche et architecture de systèmes.',
+        'footer.cvEn': 'CV Anglais (PDF) ↗',
+        'footer.cvFr': 'CV Français (PDF) ↗'
+      };
+
+      const EN_DEFAULTS = {};
+      document.querySelectorAll('[data-i18n]').forEach((el) => {
+        EN_DEFAULTS[el.getAttribute('data-i18n')] = el.textContent;
+      });
+      document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+        EN_DEFAULTS[el.getAttribute('data-i18n-html')] = el.innerHTML;
+      });
+
+      const langToggle = document.getElementById('lang-toggle');
+      const heroCvLink = document.getElementById('hero-cv-link');
+      let currentLang = 'en';
+
       // --- Writing & Ideas: Filter + Centralized JSON Sync ---
       const writingGrid = document.getElementById('writing-grid');
       const writingCount = document.getElementById('writing-count');
       const filterTabs = document.querySelectorAll('.filter-tab');
       let currentFilter = 'all';
+      let cachedArticles = null;
 
       function escapeHtml(str) {
         const div = document.createElement('div');
@@ -665,12 +779,21 @@
         return div.innerHTML;
       }
 
+      function updateWritingCount(count) {
+        if (currentLang === 'fr') {
+          writingCount.textContent = `${count} ${count === 1 ? 'essai publié' : 'essais publiés'}`;
+        } else {
+          writingCount.textContent = `${count} Published ${count === 1 ? 'Essay' : 'Essays'}`;
+        }
+      }
+
       function renderArticles(articles, filter) {
         const filtered = filter === 'all'
           ? articles
           : articles.filter((a) => a.platform.toLowerCase() === filter.toLowerCase());
 
-        writingCount.textContent = `${filtered.length} Published ${filtered.length === 1 ? 'Essay' : 'Essays'}`;
+        updateWritingCount(filtered.length);
+        const readPrefix = currentLang === 'fr' ? 'Lire sur' : 'Read on';
 
         writingGrid.innerHTML = filtered.map((article) => `
           <a class="article-card" data-platform="${escapeHtml(article.platform)}" href="${escapeHtml(article.url)}" target="_blank" rel="noopener">
@@ -686,13 +809,65 @@
                 <h3 class="article-title">${escapeHtml(article.title)}</h3>
                 <p class="article-excerpt">${escapeHtml(article.excerpt)}</p>
               </div>
-              <span class="article-read-more">Read on ${escapeHtml(article.platform)} →</span>
+              <span class="article-read-more">${readPrefix} ${escapeHtml(article.platform)} →</span>
             </div>
           </a>
         `).join('');
       }
 
-      let cachedArticles = null;
+      function applyLanguage(lang) {
+        currentLang = lang === 'fr' ? 'fr' : 'en';
+        document.documentElement.setAttribute('lang', currentLang);
+        localStorage.setItem('lang', currentLang);
+
+        if (currentLang === 'fr') {
+          document.title = 'Mohamed Amine Ghorbali — Ingénieur Logiciel, IA Appliquée';
+          langToggle.textContent = 'EN';
+          langToggle.setAttribute('aria-label', 'Switch to English');
+          heroCvLink.setAttribute('href', 'data/Mohamed_Amine_Ghorbali_CV_FR.pdf');
+        } else {
+          document.title = 'Mohamed Amine Ghorbali — Software Engineer, Applied AI';
+          langToggle.textContent = 'FR';
+          langToggle.setAttribute('aria-label', 'Passer en français');
+          heroCvLink.setAttribute('href', 'data/Mohamed_Amine_Ghorbali_Resume_EN.pdf');
+        }
+
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const key = el.getAttribute('data-i18n');
+          el.textContent = currentLang === 'fr' && FR_TRANSLATIONS[key] ? FR_TRANSLATIONS[key] : EN_DEFAULTS[key];
+        });
+
+        document.querySelectorAll('[data-i18n-html]').forEach((el) => {
+          const key = el.getAttribute('data-i18n-html');
+          el.innerHTML = currentLang === 'fr' && FR_TRANSLATIONS[key] ? FR_TRANSLATIONS[key] : EN_DEFAULTS[key];
+        });
+
+        if (cachedArticles) {
+          renderArticles(cachedArticles, currentFilter);
+        } else {
+          const cards = writingGrid.querySelectorAll('.article-card');
+          let visible = 0;
+          cards.forEach((card) => {
+            if (card.style.display !== 'none') visible += 1;
+            const readEl = card.querySelector('.article-read-more');
+            if (readEl) {
+              const readPrefix = currentLang === 'fr' ? 'Lire sur' : 'Read on';
+              readEl.textContent = `${readPrefix} ${card.dataset.platform} →`;
+            }
+          });
+          updateWritingCount(visible);
+        }
+      }
+
+      langToggle.addEventListener('click', () => {
+        applyLanguage(currentLang === 'en' ? 'fr' : 'en');
+      });
+
+      const urlLang = new URLSearchParams(window.location.search).get('lang');
+      const savedLang = localStorage.getItem('lang');
+      if (urlLang === 'fr' || (!urlLang && savedLang === 'fr')) {
+        applyLanguage('fr');
+      }
 
       fetch('data/publications.json')
         .then((res) => (res.ok ? res.json() : null))
@@ -721,7 +896,7 @@
               card.style.display = match ? '' : 'none';
               if (match) visible += 1;
             });
-            writingCount.textContent = `${visible} Published ${visible === 1 ? 'Essay' : 'Essays'}`;
+            updateWritingCount(visible);
           }
         });
       });
